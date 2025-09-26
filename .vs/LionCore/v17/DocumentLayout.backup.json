@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\handlers\\users\\getallusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\handlers\\users\\getallusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\handlers\\users\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\handlers\\users\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\common\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\common\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\common\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\common\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\commands\\users\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\commands\\users\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\commands\\users\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\commands\\users\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{451B4375-BF17-4868-BDE5-3FC31FD42969}|Back\\API\\API.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{451B4375-BF17-4868-BDE5-3FC31FD42969}|Back\\API\\API.csproj|solutionrelative:back\\api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{451B4375-BF17-4868-BDE5-3FC31FD42969}|Back\\API\\API.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{451B4375-BF17-4868-BDE5-3FC31FD42969}|Back\\API\\API.csproj|solutionrelative:back\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}|Back\\Infrastructure\\Infrastructure.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}|Back\\Infrastructure\\Infrastructure.csproj|solutionrelative:back\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\handlers\\users\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\handlers\\users\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\application\\handlers\\users\\getuserbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}|Back\\Application\\Application.csproj|solutionrelative:back\\application\\handlers\\users\\getuserbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{451B4375-BF17-4868-BDE5-3FC31FD42969}|Back\\API\\API.csproj|c:\\users\\yasiel\\source\\repos\\lioncore\\back\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{451B4375-BF17-4868-BDE5-3FC31FD42969}|Back\\API\\API.csproj|solutionrelative:back\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 37,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:155:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:157:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:159:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Back\\Application\\Common\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:03:40.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Commands\\Users\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Commands\\Users\\DeleteUserCommand.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Commands\\Users\\DeleteUserCommand.cs",
+              "RelativeToolTip": "Back\\Application\\Commands\\Users\\DeleteUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:02:47.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Commands\\Users\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Commands\\Users\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Commands\\Users\\CreateUserCommand.cs",
+              "RelativeToolTip": "Back\\Application\\Commands\\Users\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:02:36.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Back\\API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Back\\API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:01:50.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetUserByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\GetUserByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Handlers\\Users\\GetUserByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\GetUserByIdQueryHandler.cs",
+              "RelativeToolTip": "Back\\Application\\Handlers\\Users\\GetUserByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:42:15.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetAllUsersQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\GetAllUsersQueryHandler.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Handlers\\Users\\GetAllUsersQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\GetAllUsersQueryHandler.cs",
+              "RelativeToolTip": "Back\\Application\\Handlers\\Users\\GetAllUsersQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:41:58.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Common\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Common\\Interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Common\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "Back\\Application\\Common\\Interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:39:10.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "Back\\Application\\Handlers\\Users\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:40:55.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\UpdateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\Handlers\\Users\\UpdateUserCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\Handlers\\Users\\UpdateUserCommandHandler.cs",
+              "RelativeToolTip": "Back\\Application\\Handlers\\Users\\UpdateUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:42:44.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Back\\Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Application\\DependencyInjection.cs",
+              "RelativeToolTip": "Back\\Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:43:04.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Back\\Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Back\\Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:43:50.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\API\\Program.cs",
+              "RelativeDocumentMoniker": "Back\\API\\Program.cs",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\API\\Program.cs",
+              "RelativeToolTip": "Back\\API\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T19:25:55.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "Back\\API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Yasiel\\source\\repos\\LionCore\\Back\\API\\appsettings.json",
+              "RelativeToolTip": "Back\\API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-19T19:28:58.666Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

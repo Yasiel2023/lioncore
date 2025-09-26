@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Back", "Back", "{A71D9749-A68D-4DC8-B622-A9C3D0931D0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "Back\API\API.csproj", "{451B4375-BF17-4868-BDE5-3FC31FD42969}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Back\Domain\Domain.csproj", "{1E5303D4-9511-4334-AD81-15894E98E378}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Back\Infrastructure\Infrastructure.csproj", "{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application", "Back\Application\Application.csproj", "{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Front", "Front", "{A09AA13D-BE0A-4D5A-A0ED-292577333E33}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "reacttsapp", "Front\ReactTsApp\reacttsapp.esproj", "{5654A114-65D9-43EB-AC75-8DB190EC3A42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{451B4375-BF17-4868-BDE5-3FC31FD42969}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{451B4375-BF17-4868-BDE5-3FC31FD42969}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{451B4375-BF17-4868-BDE5-3FC31FD42969}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{451B4375-BF17-4868-BDE5-3FC31FD42969}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E5303D4-9511-4334-AD81-15894E98E378}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E5303D4-9511-4334-AD81-15894E98E378}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E5303D4-9511-4334-AD81-15894E98E378}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E5303D4-9511-4334-AD81-15894E98E378}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19B452E8-5923-49A2-AF82-4BB3DBF4C68E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{451B4375-BF17-4868-BDE5-3FC31FD42969} = {A71D9749-A68D-4DC8-B622-A9C3D0931D0C}
+		{1E5303D4-9511-4334-AD81-15894E98E378} = {A71D9749-A68D-4DC8-B622-A9C3D0931D0C}
+		{E4C7A1B7-6C6C-46EA-B26D-1BE2AF551789} = {A71D9749-A68D-4DC8-B622-A9C3D0931D0C}
+		{19B452E8-5923-49A2-AF82-4BB3DBF4C68E} = {A71D9749-A68D-4DC8-B622-A9C3D0931D0C}
+		{5654A114-65D9-43EB-AC75-8DB190EC3A42} = {A09AA13D-BE0A-4D5A-A0ED-292577333E33}
+	EndGlobalSection
+EndGlobal

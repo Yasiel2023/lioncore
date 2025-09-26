@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API</name>
+    </assembly>
+    <members>
+        <member name="M:API.Controllers.ProductsController.GetAllProducts">
+            <summary>
+            Get all products
+            </summary>
+        </member>
+        <member name="M:API.Controllers.ProductsController.GetProduct(System.Int32)">
+            <summary>
+            Get product by ID
+            </summary>
+        </member>
+        <member name="M:API.Controllers.ProductsController.CreateProduct(System.Object)">
+            <summary>
+            Create a new product
+            </summary>
+        </member>
+        <member name="M:API.Controllers.TestController.Get">
+            <summary>
+            Test endpoint to verify API is working
+            </summary>
+        </member>
+        <member name="M:API.Controllers.TestController.Health">
+            <summary>
+            Health check endpoint
+            </summary>
+        </member>
+        <member name="M:API.Controllers.UsersController.GetAllUsers">
+            <summary>
+            Get all users
+            </summary>
+        </member>
+        <member name="M:API.Controllers.UsersController.GetUser(System.Int32)">
+            <summary>
+            Get user by ID
+            </summary>
+        </member>
+        <member name="M:API.Controllers.UsersController.CreateUser(Application.DTOs.CreateUserDto)">
+            <summary>
+            Create a new user
+            </summary>
+        </member>
+        <member name="M:API.Controllers.UsersController.UpdateUser(System.Int32,Application.DTOs.UpdateUserDto)">
+            <summary>
+            Update an existing user
+            </summary>
+        </member>
+        <member name="M:API.Controllers.UsersController.DeleteUser(System.Int32)">
+            <summary>
+            Delete a user
+            </summary>
+        </member>
+    </members>
+</doc>
